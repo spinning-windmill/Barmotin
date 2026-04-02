@@ -1,0 +1,180 @@
+.round-results-container {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.rounds-history {
+  flex: 1;
+  min-width: 250px;
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.rounds-history h3 {
+  margin-top: 0;
+  color: #333;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 8px;
+}
+
+.rounds-history ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.rounds-history li {
+  padding: 10px;
+  margin-bottom: 8px;
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-left: 4px solid transparent;
+}
+
+.rounds-history li:hover {
+  background: #e9ecef;
+  transform: translateX(2px);
+}
+
+.rounds-history li.current-round {
+  border-left-color: #667eea;
+  background: #e3f2fd;
+}
+
+.round-summary {
+  font-size: 0.85rem;
+  color: #666;
+  margin-top: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.reset-button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.reset-button:hover {
+  background: #c82333;
+}
+
+.round-results-form {
+  flex: 3;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow-x: auto; 
+}
+
+.result-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  flex-wrap: wrap;
+  gap: 10px; 
+}
+
+.players-names {
+  font-weight: 500;
+  color: #333;
+  flex: 1; 
+  min-width: 150px; 
+}
+
+.result-select {
+  padding: 8px 12px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  background: white;
+  min-width: 180px;
+  flex-shrink: 0; 
+}
+
+.save-button {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 10px;
+  width: 100%; 
+}
+
+.save-button:hover {
+  background: #218838;
+}
+
+.round-results-form table {
+  width: 100%;
+  min-width: 500px; 
+  border-collapse: collapse;
+  margin: 15px 0;
+}
+
+.round-results-form th,
+.round-results-form td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+@media (max-width: 700px) {
+  .round-results-container {
+    flex-direction: column;
+  }
+
+  .rounds-history {
+    max-height: 200px;
+  }
+
+  .result-row {
+    flex-direction: column;
+    align-items: stretch; 
+  }
+
+  .players-names {
+    margin-bottom: 5px;
+  }
+
+  .result-select {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .round-results-form {
+    padding: 15px;
+  }
+
+  .round-results-form {
+    overflow-x: auto;
+  }
+
+  .round-results-form table {
+    min-width: 100%;
+  }
+}
